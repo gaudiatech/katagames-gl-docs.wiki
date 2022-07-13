@@ -10,7 +10,7 @@ Below you'll find many tips and tricks for exploring the pre-alpha2
 
 **Is there a way to view the FULL, dynamic list of all games that are available?**
 
-* Yes, simply click this [handy link](https://metaverse.gaudia-tech.com/gamelist.php) to request the list directly from our. It's in raw format but it's the most accurate list you can get.
+* Yes, simply click this [handy link](https://metaverse.gaudia-tech.com/gamelist.php) to request the list directly from our server API. It's in raw format but it's the most accurate list you can get.
 
 **Is it really necessary to walk from one game to the other?**
 
