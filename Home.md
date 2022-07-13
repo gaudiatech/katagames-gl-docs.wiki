@@ -2,21 +2,29 @@
 
 ## Q. and A.
 
-A few tips and tricks for the pre-alpha2:
+Below you'll find many tips and tricks for exploring the pre-alpha2
 
-_Where am I supposed to find the pre-alpha2 of KATA.GAMES anyway?!_
+**Where am I supposed to find the pre-alpha2 of KATA.GAMES anyway?!**
 
 * [Here](http://metaverse.gaudia-tech.com), don't worry if it takes some time to load. This should work it has been tested many times. Use Chrome for better results (speed, compatibility...)
 
-_Is there a way to view the FULL, dynamic list of all games that are available?_
+**Is there a way to view the FULL, dynamic list of all games that are available?**
 
 * Yes, simply click this [handy link](https://metaverse.gaudia-tech.com/gamelist.php) to request the list directly from our. It's in raw format but it's the most accurate list you can get.
 
-_Is it really necessary to walk from one game to the other?_
+**Is it really necessary to walk from one game to the other?**
 
-* In theory yes, but since it's the pre-alpha2 (lags and bugs are still present) you can just use the `niobepolis terminal`. To do so, either walk to a terminal (you cand find several scattered around the map) or even faster: press F2.
+* In theory yes, players sould walk. But since it's the pre-alpha2 (lags and bugs are still present) you can just use the `niobepolis terminal`. To do so, either walk to a terminal (you cand find several scattered around the map) or even faster: press F2.
 
-_Is there a way to create my own game and add it to this world?_
+**Why do you call this software "innovative"? This looks old/ ugly/ awkward**
+
+* Well, let's conduct an experiment:  
+(a) open the niobepolis terminal by pressing F2 for example  
+(b) type `edit niobepolis` confirm by pressing `y`  
+(c) how many games do you know are capable of showing their own source-code during a live execution?  
+In the long run people will be able to code and create. The only limit will be their imagination. This is only the beginning!
+
+**Is there a way to create my own game and add it to this world?**
 
 * Of course! That's the whole point! But right now KATA.GAMES is in pre-alpha phase so it's still a bit tricky to add a game. Indeed, the `clone` command is so bugged that it's out-of-order so you would need to start from scratch (almost). Also **we greatly lack documentation**.
 In the console you can write:
@@ -30,6 +38,11 @@ Just ask for help via our Discord! It's hands-down the best solution.
 [discord.gg/nyvDpXebZB](https://discord.gg/nyvDpXebZB)
 
 You can also find some information here: [doc](https://kata.games/developers) unfortunately as of today, it is very outdated.
+
+**I know I can see the source-code of niobepolis, but can I see it in a real IDE?**
+
+* There [you go](https://github.com/wkta/unstable-niobe/blob/main/niobepolis/mashup.py)
+
 
 ## Contribute
 
