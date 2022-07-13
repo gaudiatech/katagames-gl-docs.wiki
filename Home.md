@@ -4,4 +4,4 @@ So what can you find here? We invite you to browse:
 
 ***
 
-* [information about teleporters](../Teleporters)
+* [information about teleporters](wiki/Teleporters)
