@@ -20,7 +20,7 @@ Below you'll find many tips and tricks for exploring the pre-alpha2
 
 * Well, let's conduct an experiment:  
 (a) open the niobepolis terminal by pressing F2 for example  
-(b) type `edit niobepolis` confirm by pressing `y`  
+(b) type `edit niobepolis` and confirm your choice by typing `yes`  
 (c) how many games do you know are capable of showing their own source-code during a live execution?  
 In the long run people will be able to code and create. The only limit will be their imagination. This is only the beginning!
 
