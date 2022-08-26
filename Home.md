@@ -1,16 +1,19 @@
 # KATA.GAMES - Welcome to offical wiki
 
+The pre-alpha 3 is out!
+
+
 ## Q. and A.
 
 Below you'll find many tips and tricks for exploring the pre-alpha2
 
-**Where am I supposed to find the pre-alpha2 of KATA.GAMES anyway?!**
+**Where am I supposed to find the pre-alpha 3 of KATA.GAMES anyway?!**
 
 * [Here](http://metaverse.gaudia-tech.com), don't worry if it takes some time to load. This should work it has been tested many times. Use Chrome for better results (speed, compatibility...)
 
 **Is there a way to view the FULL, dynamic list of all games that are available?**
 
-* Yes, simply click this [handy link](https://metaverse.gaudia-tech.com/gamelist.php) to request the list directly from our server API. It's in raw format but it's the most accurate list you can get.
+* Yes, simply click this [handy link](https://kata.games/gamelist.php) to request the list directly from our server API. It's in raw format but it's the most accurate list you can get.
 
 **Is it really necessary to walk from one game to the other?**
 
