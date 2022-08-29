@@ -5,11 +5,11 @@ The pre-alpha 3 is out!
 
 ## Q. and A.
 
-Below you'll find many tips and tricks for exploring the pre-alpha2
+Below you'll find many tips and tricks for exploring the pre-alpha
 
 **Where am I supposed to find the pre-alpha 3 of KATA.GAMES anyway?!**
 
-* [Here](http://metaverse.gaudia-tech.com), don't worry if it takes some time to load. This should work it has been tested many times. Use Chrome for better results (speed, compatibility...)
+* Click [here](http://kata.games) to play. Don't worry if it takes some time to load. It should work it has been tested many times. Using a fast browser is important for good results. Testing with Chrome is recommended (speed, compatibility...)
 
 **Is there a way to view the FULL, dynamic list of all games that are available?**
 
