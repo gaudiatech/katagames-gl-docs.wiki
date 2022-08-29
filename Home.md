@@ -24,28 +24,30 @@ Below you'll find many tips and tricks for exploring the pre-alpha
 * Well, let's conduct an experiment:  
 (a) open the niobepolis terminal by pressing F2 for example  
 (b) type `edit niobepolis` and confirm your choice by typing `yes`  
-(c) how many games do you know are capable of showing their own source-code during a live execution?  
-In the long run people will be able to code and create. The only limit will be their imagination. This is only the beginning!
+(c) press Ctrl+H to Toggle off the syntax highlighting feature, this improves the speed a lot. For long files it's required to disable the highlighting, for now  
+(d) Now, how many games do you know are capable of showing their own up-to-date source-code during a live execution?  
+Thanks to this technology, in the long run people will be able to code and create. The only limit will be their imagination. This is only the beginning!
 
 **Is there a way to create my own game and add it to this world?**
 
-* Of course! That's the whole point! But right now KATA.GAMES is in pre-alpha phase so it's still a bit tricky to add a game. Indeed, the `clone` command is so bugged that it's out-of-order so you would need to start from scratch (almost). Also **we greatly lack documentation**.
+* Of course! That's the whole point! But right now KATA.GAMES is in pre-alpha phase so it's still a bit tricky. In particular **we greatly lack documentation/tutorials**.
+To create your own game cartridge you can copy one that exists and change its content.
 In the console you can write:
-`edit myCartridgeName`
-then, while in the editor if you press `Ctrl+S` this will "push" your work to the server.
-To verify that the script works you could start by replacing: `kengi.ImgBasedFont` (it is bugged)
-by a regular `pygame.font.Font` object. The rest of the code remains unchanged. You can exit the editor by pressing ESCAPE,
-then teleport to your game by typing `tp myCartridgeName`.
+`clone mousetester myCartridgeName`
+then, `edit myCartridge name`.
+While in the editor if you press `Ctrl+S` this will "push" your work to the server. It's important to verify that your script has no bugs before you exit the editor (otherwise it may crash the software and you would have to reload via F5/reload web page).
+To verify that you have no bugs, you can preview execution of your cartridge by pressing `Ctrl+L`  
+At anytime you can exit the editor by pressing ESCAPE.  
+When you're done teleport to your game like it's done usually by typing `tp myCartridgeName`.  
+Also, ask for help via our Discord! It's hands-down the best solution, you will learn a lot! [discord.gg/nyvDpXebZB](https://discord.gg/nyvDpXebZB)
 
-Just ask for help via our Discord! It's hands-down the best solution.
-[discord.gg/nyvDpXebZB](https://discord.gg/nyvDpXebZB)
-
-You can also find some information here: [doc](https://kata.games/developers) unfortunately as of today, it is very outdated.
+You can also find some information here:
+ [doc](https://kata.games/developers). This was the documentation for the old SDK. Unfortunately as of today, it is very outdated.
 
 **I know I can see the source-code of niobepolis, but can I see it in a real IDE?**
 
 * There [you go](https://github.com/wkta/unstable-niobe/blob/main/niobepolis/mashup.py)
-
+beware this one may be outdated, too.
 
 ## Contribute
 
