@@ -40,7 +40,7 @@ To verify that you have no bugs, you can preview execution of your cartridge by 
 At anytime you can exit the editor by pressing ESCAPE.  
 When you're done teleport to your game like it's done usually by typing `tp myCartridgeName`.  
 Also, ask for help via our Discord! It's hands-down the best solution, you will learn a lot!
- [discord.gg/nyvDpXebZB](https://discord.gg/UyCkFW7se6)
+ [Link to join the DISCORD](https://discord.gg/UyCkFW7se6)
 
 You can also find some information here:
  [doc](https://kata.games/developers). This was the documentation for the old SDK. Unfortunately as of today, it is very outdated.
