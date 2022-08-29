@@ -39,7 +39,8 @@ While in the editor if you press `Ctrl+S` this will "push" your work to the serv
 To verify that you have no bugs, you can preview execution of your cartridge by pressing `Ctrl+L`  
 At anytime you can exit the editor by pressing ESCAPE.  
 When you're done teleport to your game like it's done usually by typing `tp myCartridgeName`.  
-Also, ask for help via our Discord! It's hands-down the best solution, you will learn a lot! [discord.gg/nyvDpXebZB](https://discord.gg/nyvDpXebZB)
+Also, ask for help via our Discord! It's hands-down the best solution, you will learn a lot!
+ [discord.gg/nyvDpXebZB](https://discord.gg/UyCkFW7se6)
 
 You can also find some information here:
  [doc](https://kata.games/developers). This was the documentation for the old SDK. Unfortunately as of today, it is very outdated.
