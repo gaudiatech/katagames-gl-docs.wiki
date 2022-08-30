@@ -15,9 +15,18 @@ Below you'll find many tips and tricks for exploring the pre-alpha
 
 * Yes, simply click this [handy link](https://kata.games/gamelist.php) to request the list directly from our server API. It's in raw format but it's the most accurate list you can get.
 
+**How am I supposed to use the code editor?**
+
+* shortcuts are: Ctrl+S: save file, Ctrl+L: run code in debug mode (this avoids crashing the app)  
+to split your large file into smaller parts you can add a special comment line: `# >>>mychunk.py` then run code with Ctrl+S,Ctrl+L. This will split your large file.
+
+**I am stuck because I have too many tabs in the editor what can i do?**
+
+* Since you cannot click on all tabs, you can still cycle through the tab set by using the Ctrl+D shortcut.
+
 **Is it really necessary to walk from one game to the other?**
 
-* In theory yes, players sould walk. But since it's the pre-alpha2 (lags and bugs are still present) you can just use the `niobepolis terminal`. To do so, either walk to a terminal (you cand find several scattered around the map) or even faster: press F2.
+* In theory yes, players sould walk. But since it's the pre-alpha (lags and bugs are still present) you can just use the `niobepolis terminal`. To do so, either walk to a terminal entity (there are several of 'em scattered around the map) or even faster: press F2.
 
 **Why do you call this software "innovative"? This looks old/ ugly/ awkward**
 
