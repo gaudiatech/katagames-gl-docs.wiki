@@ -1,43 +1,43 @@
 # KATA.GAMES - Welcome to offical wiki
 
-The pre-alpha 3 is out!
+_NEW in October 2022: pre-alpha 0.1.3 is out!_
 
 
 ## Q. and A.
 
-Below you'll find many tips and tricks for exploring the pre-alpha
+Below you will find tips and tricks so you can easily explore our tech demo (it's a pre-alpha version!)
 
-**Where am I supposed to find the pre-alpha 3 of KATA.GAMES anyway?!**
+### [Q] where am I supposed to find the tech demo KATA.GAMES anyway?!
 
-* Click [here](http://kata.games) to play. Don't worry if it takes some time to load. It should work it has been tested many times. Using a fast browser is important for good results. Testing with Chrome is recommended (speed, compatibility...)
+* The url [https://kata.games](https://kata.games) takes you directly to the demo.
 
-**Is there a way to view the FULL, dynamic list of all games that are available?**
+Don't worry if it takes some time to load. It should work it has been tested many times. Using a fast browser is important for good results. Testing with Chrome is recommended (speed, compatibility, ...). Also there are a few known bugs. If nothing happens when you load the website, try upgrading your browser to the latest version. Thanks.
 
-* Yes, simply click this [handy link](https://kata.games/gamelist.php) to request the list directly from our server API. It's in raw format but it's the most accurate list you can get.
+### [Q] is there a way to view the FULL, dynamic list of all games that are available?**
 
-**How am I supposed to use the code editor?**
+* Yes, simply click the [handy link](https://kata.games/list) to request the list directly from our server API. It's in raw format but it's the most accurate list you can get.
 
-* shortcuts are: Ctrl+S: save file, Ctrl+L: run code in debug mode (this avoids crashing the app)  
-to split your large file into smaller parts you can add a special comment line: `# >>>mychunk.py` then run code with Ctrl+S,Ctrl+L. This will split your large file.
 
-**I am stuck because I have too many tabs in the editor what can i do?**
+### [Q] why is this software considered "innovative"?**
 
-* Since you cannot click on all tabs, you can still cycle through the tab set by using the Ctrl+D shortcut.
+_Let's conduct an experiment:_
+1. open the niobepolis terminal by pressing F2 for example
+1. type `edit flappy` and confirm your choice by typing `yes`
+1. by using Kata.Games, not only can you play games... You can also edit and create them on-the-fly!
+The only limit of this virtual world is your imagination and your level of commitment as a Builder.
+What you've seen here is only the beginning!
 
-**Is it really necessary to walk from one game to the other?**
 
+### [Q] is it really necessary to walk from one game to the other?
 * In theory yes, players sould walk. But since it's the pre-alpha (lags and bugs are still present) you can just use the `niobepolis terminal`. To do so, either walk to a terminal entity (there are several of 'em scattered around the map) or even faster: press F2.
 
-**Why do you call this software "innovative"? This looks old/ ugly/ awkward**
 
-* Well, let's conduct an experiment:  
-(a) open the niobepolis terminal by pressing F2 for example  
-(b) type `edit niobepolis` and confirm your choice by typing `yes`  
-(c) press Ctrl+H to Toggle off the syntax highlighting feature, this improves the speed a lot. For long files it's required to disable the highlighting, for now  
-(d) Now, how many games do you know are capable of showing their own up-to-date source-code during a live execution?  
-Thanks to this technology, in the long run people will be able to code and create. The only limit will be their imagination. This is only the beginning!
+### [Q] what if my question is not listed below/I want to talk about the project?**
+Feel free to join our Discord! It's hands-down the best solution if you wish to learn and/or join our community!
+ [Link to join the DISCORD](https://discord.gg/SHdJhcWvQD)
 
-**Is there a way to create my own game and add it to this world?**
+
+### [Q] is there a way to create my own game and add it to this world?
 
 * Of course! That's the whole point! But right now KATA.GAMES is in pre-alpha phase so it's still a bit tricky. In particular **we greatly lack documentation/tutorials**.
 To create your own game cartridge you can copy one that exists and change its content.
@@ -48,23 +48,32 @@ While in the editor if you press `Ctrl+S` this will "push" your work to the serv
 To verify that you have no bugs, you can preview execution of your cartridge by pressing `Ctrl+L`  
 At anytime you can exit the editor by pressing ESCAPE.  
 When you're done teleport to your game like it's done usually by typing `tp myCartridgeName`.  
-Also, ask for help via our Discord! It's hands-down the best solution, you will learn a lot!
- [Link to join the DISCORD](https://discord.gg/UyCkFW7se6)
 
 You can also find some information here:
  [doc](https://kata.games/developers). This was the documentation for the old SDK. Unfortunately as of today, it is very outdated.
 
-**I know I can see the source-code of niobepolis, but can I see it in a real IDE?**
+### [Q] how am I supposed to use the code editor?
+
+* shortcuts are: Ctrl+S: save file, Ctrl+L: run code in debug mode (this avoids crashing the app)  
+to split your large file into smaller parts you can add a special comment line: `# >>>mychunk.py` then run code with Ctrl+S,Ctrl+L. This will split your large file.
+
+### [Q] I am stuck in the editor because I have too many tabs (pseudo-files) in my program, what can I do?
+
+* Since you cannot click on all tabs (no scrolling implemented yet),
+you can still cycle through the tab set by using the Ctrl+D shortcut.
+
+
+### [Q] I know I can see the source-code of niobepolis, but can I see it in a real IDE?**
 
 * There [you go](https://github.com/wkta/unstable-niobe/blob/main/niobepolis/mashup.py)
 beware this one may be outdated, too.
 
-## Contribute
+## Wanna contribute?
 
 You can help us to improve KATA GAMES and its documentation if you like the project.
 With you help, it can become fully operational **MUCH FASTER**
 Feel free to contact the project lead: moonb3ndr#7412
 
-## Reference /further info
+## Further info
 
-* [information about teleporters](wiki/Teleporters)
+* Where do portals lead? You can get [an accurate answer but in a raw format!](https://kata.games/portals.php)
