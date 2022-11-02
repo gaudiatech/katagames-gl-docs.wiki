@@ -58,6 +58,8 @@ In the meantime, here a few hints:
 
 * `zombies`: sorry this game cartridge is really raw and unfinished! You should'nt be playing this just yet. It is published just to provide testers with a glimpse of what the future of Kata.Games holds for you... If you still want to test it a bit and promise that you won't be frustrated, well current keys are: C(change weapon), SPACE(shoot), X(plant bomb, once you found one)
 
+* `pokeruth`: keys that you can use are: Backspace (check / Fold ), Enter (Start game/Bet), Spacebar (large Bet x4)
+
 * `tetrav`: it's a clone of tetris but with a twist. In the menu, select play using arrow keys+enter or the mouse. During game you can use all four arrow keys, and SPACEBAR to speed up (tetromino instant fall). It includes one different shape that is difficult to use, but also one rule that makes the game easier: every 10 lines or so, you get the "avalanche" special event. This will tamp all your tetrominoes and send your score to new heights! The goal of this game is obviously reach the highest score.
 
 * `colordigger`: can be played using the mouse only+ LMB(left mouse button). The goal here is to create the biggest "blobs" of a same color by using gravity, then click the large blob to make it disappear. The larger the blob, the more points you receive at once. The goal is to reach the highest score
