@@ -1,11 +1,28 @@
 # KATA.GAMES - Welcome to offical wiki
 
-_NEW in October 2022: pre-alpha 0.1.3 is out!_
+_NEW in October 2022: pre-alpha 0.1.4 is out!_
 
 
 ## Q. and A.
 
 Below you will find tips and tricks so you can easily explore our tech demo (it's a pre-alpha version!)
+
+### [Q] are there instructions for each portal?
+
+Sorry, not for the moment! But we're working on it. In the near future, the goal will be to have a short tutorial in each and every game. Most games can be stopped by pressing ESCAPE.
+
+In the meantime, here a few hints:
+
+* `zombies`: sorry this game cartridge is really raw and unfinished! You should'nt be playing this just yet. It is published just to provide testers with a glimpse of what the future of Kata.Games holds for you... If you still want to test it a bit and promise that you won't be frustrated, well current keys are: C(change weapon), SPACE(shoot), X(plant bomb, once you found one)
+
+* `tetrav`: it's a clone of tetris but with a twist. In the menu, select play using arrow keys+enter or the mouse. During game you can use all four arrow keys, and SPACEBAR to speed up (tetromino instant fall). It includes one different shape that is difficult to use, but also one rule that makes the game easier: every 10 lines or so, you get the "avalanche" special event. This will tamp all your tetrominoes and send your score to new heights! The goal of this game is obviously reach the highest score.
+
+* `colordigger`: can be played using the mouse only+ LMB(left mouse button). The goal here is to create the biggest "blobs" of a same color by using gravity, then click the large blob to make it disappear. The larger the blob, the more points you receive at once. The goal is to reach the highest score
+
+* `asteroTempl`: this game is unfinished but can already be used. The goal is to shoot all asteroids as fast as possible. Use arrow keys +space to shoot.
+
+* `flappy`: it's just a flappy bird clone. Use the mouse click (right button) to fly, and try to overcome as many obstacles as you can!
+
 
 ### [Q] where am I supposed to find the tech demo KATA.GAMES anyway?!
 
